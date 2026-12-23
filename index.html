@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>顾予安的专属学习小站 · 考研英语翻译速成</title>
+<meta name="description" content="考研英语二翻译半小时速成：真题词组、专有名词、五年真题翻译与参考译文，手机点开就能背。">
+<meta name="theme-color" content="#fff6f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --bg:#fff6f2; --bg2:#eef9f4;
+    --card:#ffffff; --ink:#3b3340; --muted:#8d8193; --line:#f1e3e8;
+    --pink:#ff8ba7; --pink-ink:#c2557a; --pink-soft:#ffe9ef;
+    --mint:#4fb79f; --mint-ink:#2f8d78; --mint-soft:#e2f6f0;
+    --amber-soft:#fff4dc; --amber-ink:#9c6c12;
+    --shadow:0 8px 24px rgba(196,131,153,.14);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#1b1820; --bg2:#16201d;
+      --card:#272330; --ink:#f2ecf5; --muted:#a89db1; --line:#3b3545;
+      --pink:#ff9db6; --pink-ink:#ffb3c6; --pink-soft:#3a2a33;
+      --mint:#5fcdb5; --mint-ink:#8de2d0; --mint-soft:#20362f;
+      --amber-soft:#3a3222; --amber-ink:#f0c675;
+      --shadow:0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; min-height:100vh; padding-bottom:48px;
+    background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 340px,var(--bg) 760px);
+    background-attachment:fixed;
+    color:var(--ink); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased; -webkit-tap-highlight-color:transparent;
+  }
+  .hero{padding:28px 18px 10px; max-width:860px; margin:0 auto}
+  .hero-badge{display:inline-block; font-size:12px; font-weight:700; color:var(--pink-ink); background:var(--pink-soft); padding:4px 12px; border-radius:999px; letter-spacing:.5px}
+  h1{font-size:29px; line-height:1.28; margin:10px 0 6px; letter-spacing:.5px}
+  h1 .accent{color:var(--pink-ink)}
+  .sub{margin:0; color:var(--muted); font-size:14px}
+  .progress-card{margin-top:16px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow)}
+  .progress-top{display:flex; justify-content:space-between; align-items:baseline; font-size:13.5px; color:var(--muted); font-weight:600}
+  .progress-top strong{font-size:19px; color:var(--pink-ink); letter-spacing:.5px}
+  .bar{height:10px; background:var(--bg); border:1px solid var(--line); border-radius:999px; overflow:hidden; margin:8px 0 8px}
+  .bar > i{display:block; height:100%; width:0; border-radius:999px; background:linear-gradient(90deg,var(--pink),var(--mint)); transition:width .35s ease}
+  .progress-sub{display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12px; color:var(--muted)}
+  .link-btn{border:0; background:none; color:var(--pink-ink); font-size:12px; font-weight:700; cursor:pointer; padding:2px 4px; text-decoration:underline; text-underline-offset:2px}
+  .tabs{
+    position:sticky; top:0; z-index:30; display:flex; gap:8px; overflow-x:auto;
+    padding:10px 16px; max-width:860px; margin:0 auto;
+    background:color-mix(in srgb, var(--bg) 86%, transparent);
+    -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+    scrollbar-width:none;
+  }
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto; border:1px solid var(--line); background:var(--card); color:var(--ink); padding:8px 14px; border-radius:999px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit}
+  .tab.active{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+  main{max-width:860px; margin:0 auto; padding:4px 16px 0}
+  .panel{display:none}
+  .panel.active{display:block}
+  .panel-tip{font-size:12.5px; color:var(--muted); margin:6px 0 10px}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 14px}
+  .chip{border:1px solid var(--line); background:var(--card); color:var(--muted); border-radius:999px; padding:6px 13px; font-size:13px; font-weight:700; cursor:pointer; font-family:inherit}
+  .chip.active{background:var(--pink-soft); border-color:var(--pink); color:var(--pink-ink)}
+  .sec-title{display:flex; align-items:baseline; justify-content:space-between; gap:8px; font-size:14.5px; font-weight:800; color:var(--ink); margin:18px 2px 8px; letter-spacing:.3px}
+  .sec-title .count{font-size:12px; font-weight:600; color:var(--muted)}
+  .grid{display:grid; grid-template-columns:1fr; gap:10px}
+  @media (min-width:640px){ .grid{grid-template-columns:1fr 1fr} }
+  .pcard{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 14px 11px; box-shadow:var(--shadow); cursor:pointer; user-select:none; transition:transform .12s ease, border-color .15s ease; outline:none}
+  .pcard:active{transform:scale(.985)}
+  .pcard:focus-visible{border-color:var(--pink); box-shadow:0 0 0 3px var(--pink-soft)}
+  .pcard.revealed{border-color:var(--pink)}
+  .pcard.mem{border-color:var(--mint)}
+  .pcard-top{display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:5px}
+  .pill{font-size:11px; font-weight:700; color:var(--muted); background:var(--bg); border:1px solid var(--line); padding:2px 9px; border-radius:999px; letter-spacing:.3px}
+  .mem-btn{border:1px solid var(--line); background:transparent; color:var(--muted); border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit}
+  .mem-btn.on{background:var(--mint-soft); border-color:var(--mint); color:var(--mint-ink)}
+  .pcard-en{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif; font-size:17px; font-weight:700; line-height:1.4; word-break:break-word}
+  .pcard-ans{margin-top:8px; font-size:14.5px; line-height:1.6; transition:filter .15s ease, opacity .15s ease}
+  .pcard-ans .zh{font-weight:600}
+  .pcard-ans .note{display:inline-block; margin-top:5px; font-size:12px; color:var(--muted); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:1px 8px; line-height:1.6}
+  .pcard:not(.revealed) .pcard-ans{filter:blur(5px); opacity:.32; user-select:none; pointer-events:none}
+  .pcard .hint{font-size:12px; color:var(--pink-ink); font-weight:700; margin-top:8px}
+  .pcard.revealed .hint{display:none}
+  .toolbar{display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 12px}
+  .mini-btn{border:1px solid var(--line); background:var(--bg); color:var(--ink); border-radius:999px; padding:6px 13px; font-size:12.5px; font-weight:700; cursor:pointer; font-family:inherit}
+  .mini-btn.on{background:var(--pink-soft); border-color:var(--pink); color:var(--pink-ink)}
+  .paper{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); margin-bottom:16px; overflow:hidden}
+  .paper-head{display:flex; align-items:center; gap:8px; width:100%; padding:14px 16px; border:0; background:transparent; color:inherit; font-family:inherit; text-align:left; cursor:pointer}
+  .paper-head h2{font-size:16.5px; margin:0; letter-spacing:.2px}
+  .paper-head .score{margin-left:auto; font-size:12px; font-weight:800; color:var(--pink-ink); background:var(--pink-soft); padding:3px 10px; border-radius:999px; white-space:nowrap}
+  .paper-head .chev{color:var(--muted); font-size:13px; transition:transform .2s ease}
+  .paper.collapsed .paper-body{display:none}
+  .paper.collapsed .chev{transform:rotate(-90deg)}
+  .paper-body{padding:2px 16px 16px; border-top:1px dashed var(--line)}
+  .para{margin-top:14px}
+  .para .en{font-family:"Iowan Old Style",Georgia,"Times New Roman",serif; font-size:15.5px; line-height:1.72; margin:0}
+  .trans{margin-top:9px; border-radius:12px; padding:10px 12px; font-size:14px; line-height:1.8}
+  .trans.ref{background:var(--mint-soft); border-left:3px solid var(--mint)}
+  .trans.draft{background:var(--amber-soft); border-left:3px solid #e6b450}
+  .trans .lbl{display:block; font-size:11px; font-weight:800; letter-spacing:.5px; margin-bottom:3px; opacity:.75}
+  .trans.ref .lbl{color:var(--mint-ink)}
+  .trans.draft .lbl{color:var(--amber-ink)}
+  .hidden{display:none}
+  .notice{font-size:12px; color:var(--muted); margin:6px 2px 0}
+  .notes{margin-top:16px; background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:10px 14px}
+  .notes h3{font-size:13px; margin:0 0 6px; color:var(--pink-ink); letter-spacing:.3px}
+  .notes ul{margin:0; padding-left:18px; font-size:13.5px; line-height:1.85}
+  .notes li{margin:2px 0}
+  .notes b{color:var(--pink-ink)}
+  .gal{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  @media (min-width:640px){ .gal{grid-template-columns:repeat(3,1fr)} }
+  .gal button{padding:0; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--card); cursor:pointer; box-shadow:var(--shadow); font-family:inherit; color:inherit; text-align:left}
+  .gal img{display:block; width:100%; height:170px; object-fit:cover; object-position:top; background:#f5f0f2}
+  .gal .cap{font-size:12px; padding:8px 10px; color:var(--muted); line-height:1.45}
+  .gal .cap b{display:block; color:var(--ink); font-size:12.5px}
+  footer{max-width:860px; margin:28px auto 0; padding:0 18px; text-align:center; font-size:12px; color:var(--muted); line-height:1.8}
+  .lightbox{position:fixed; inset:0; z-index:100; display:none; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:16px; background:rgba(18,13,24,.93)}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%; max-height:80vh; border-radius:10px; object-fit:contain; background:#fff}
+  .lb-cap{color:#fff; font-size:13px; text-align:center; max-width:640px}
+  .lb-close{position:absolute; top:14px; right:14px; width:38px; height:38px; border-radius:50%; border:0; background:rgba(255,255,255,.2); color:#fff; font-size:18px; cursor:pointer; line-height:1}
+  .lb-nav{display:flex; gap:12px}
+  .lb-nav button{border:0; background:rgba(255,255,255,.16); color:#fff; border-radius:999px; padding:8px 18px; font-size:13.5px; font-weight:700; cursor:pointer; font-family:inherit}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="hero-badge">📚 考研英语二 · 翻译冲刺</span>
+  <h1>顾予安的<br><span class="accent">专属学习小站</span></h1>
+  <p class="sub">考研英语翻译半小时速成 · 7 张笔记做成手机点开就能背的复习卡</p>
+  <div class="progress-card">
+    <div class="progress-top"><span>已背卡片</span><strong id="progText">0 / 0</strong></div>
+    <div class="bar"><i id="progBar"></i></div>
+    <div class="progress-sub">
+      <span>点卡片看释义，点「已背」记进度（自动存在本机）</span>
+      <button class="link-btn" id="resetBtn" type="button">清空进度</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="板块切换">
+  <button class="tab active" data-tab="phrases" type="button">📝 真题词组</button>
+  <button class="tab" data-tab="proper" type="button">🏷️ 专有名词</button>
+  <button class="tab" data-tab="papers" type="button">📖 真题翻译</button>
+  <button class="tab" data-tab="originals" type="button">🖼️ 原图</button>
+</nav>
+
+<main>
+  <section class="panel active" id="panel-phrases">
+    <p class="panel-tip">2010–2013 真题高频词组 · 先自己想想中文，再点卡片对答案。</p>
+    <div class="chips" id="phraseChips"></div>
+    <div id="phraseList"></div>
+  </section>
+
+  <section class="panel" id="panel-proper">
+    <p class="panel-tip">专有名词必会：地点、机构组织、人物、专有概念，考场上照固定译法写。</p>
+    <div class="chips" id="properChips"></div>
+    <div id="properList"></div>
+  </section>
+
+  <section class="panel" id="panel-papers">
+    <p class="panel-tip">2010–2014 五年英语二翻译真题：先读英文，再点开「参考译文」对照；「原图批改版」是笔记里的手写批改版译文。</p>
+    <div class="toolbar">
+      <button class="mini-btn" id="showAllRef" type="button">👀 显示全部参考译文</button>
+      <button class="mini-btn" id="hideAllRef" type="button">🙈 收起全部译文</button>
+    </div>
+    <div id="paperList"></div>
+  </section>
+
+  <section class="panel" id="panel-originals">
+    <p class="panel-tip">7 张原始笔记图片，点开可放大、左右翻页。</p>
+    <div class="gal" id="gallery"></div>
+  </section>
+</main>
+
+<footer>
+  <div>顾予安的专属学习小站 · 考研英语翻译速成</div>
+  <div>内容整理自 7 张小红书笔记原图，仅供个人复习使用 ✨</div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="查看原图">
+  <button class="lb-close" id="lbClose" type="button" aria-label="关闭">✕</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+  <div class="lb-nav">
+    <button id="lbPrev" type="button">← 上一张</button>
+    <button id="lbNext" type="button">下一张 →</button>
+  </div>
+</div>
+
+<script>
+/* ---------------- 数据（逐字整理自 7 张原图） ---------------- */
+const PHRASES = [
+  { year: '2010', items: [
+    { en: 'define…as…', zh: '把……定义为', note: '固定结构' },
+    { en: 'endless', zh: 'adj. 无休止的，无穷尽的', note: '' },
+    { en: 'false cheerfulness', zh: '虚假的乐观／愉悦', note: 'cheerfulness：愉悦、开朗' },
+    { en: 'be in touch with reality', zh: '认清现实、立足现实', note: '' },
+    { en: 'a Harvard professor', zh: '哈佛大学教授', note: '专有机构固定译法' },
+    { en: 'make the best of', zh: '充分利用，尽力从……中获益', note: '' },
+    { en: 'three optimistic exercises', zh: '三种乐观训练方法', note: 'exercise 此处为练习、训练' },
+    { en: 'grant oneself permission to be human', zh: '接纳自身的不完美', note: '习语' },
+    { en: 'reconstruction', zh: '认知重构（复盘）', note: '' },
+    { en: 'perspective', zh: '大局观、长远视角', note: '' },
+    { en: 'acknowledging', zh: '（动名词）承认、认清', note: '' },
+    { en: 'grand', zh: 'adj. 宏大的，全局的', note: '' },
+    { en: 'in the grand scheme of life', zh: '从人生全局来看', note: '固定习语' }
+  ]},
+  { year: '2011', items: [
+    { en: 'would have thought', zh: '谁能想到', note: '虚拟语气，表惊讶，对过去情况的设想' },
+    { en: 'take a surprising toll on', zh: '对……造成惊人的负面影响', note: '固定搭配，勿译死亡相关' },
+    { en: 'depending on', zh: '取决于', note: '分词作状语' },
+    { en: 'packed with', zh: '配备有、装满', note: '过去分词后置定语' },
+    { en: 'monitor…closely', zh: '密切监测', note: 'closely 不可漏译' },
+    { en: 'make improvements', zh: '加以改进、进行改善', note: '勿译为发展进步' },
+    { en: 'on the road to', zh: '通往……之路', note: 'to 为介词，后接名词' }
+  ]},
+  { year: '2012', items: [
+    { en: 'Silicon Valley', zh: '硅谷', note: '专有名词，固定译法' },
+    { en: 'be particularly likely to', zh: '尤其有可能，更容易', note: '表倾向性' },
+    { en: 'household', zh: 'n. 家庭；住户', note: '不要译成房屋、房主' },
+    { en: 'deprive…of…', zh: '剥夺，使……丧失', note: '固定搭配' },
+    { en: 'much-needed', zh: 'adj. 亟需的，急需的', note: '修饰名词' },
+    { en: 'come up with', zh: '想出，研发出', note: '及物，后接方案/产品' }
+  ]},
+  { year: '2013', items: [
+    { en: 'overwhelmed with', zh: '被……压得不堪重负', note: '表因大量事物而难以承受' },
+    { en: 'seem to', zh: '似乎，好像', note: '后接状态/动作' },
+    { en: 'store away', zh: '储存，存放', note: 'neatly 有序地' },
+    { en: 'powerful memory', zh: '超强的记忆力', note: 'powerful 表强大的' },
+    { en: 'vivid', zh: 'adj. 真切的、鲜活的', note: '形容记忆感受，不只是生动' },
+    { en: 'on Broadway', zh: '在百老汇', note: '专有地点，固定译法' },
+    { en: "pop into one's mind", zh: '突然浮现在某人脑海中', note: '习语' }
+  ]}
+];
+
+const PROPER = [
+  { cat: '地点', short: '地点', items: [
+    ['Silicon Valley', '硅谷'],
+    ['the Pacific', '太平洋'],
+    ['the Atlantic', '大西洋'],
+    ['the Mediterranean', '地中海'],
+    ['the Arctic', '北极'],
+    ['the Amazon', '亚马逊（雨林/河）'],
+    ['California', '加利福尼亚'],
+    ['New York', '纽约'],
+    ['London', '伦敦'],
+    ['Paris', '巴黎'],
+    ['Sydney', '悉尼']
+  ]},
+  { cat: '国际机构 & 组织', short: '机构组织', items: [
+    ['the United Nations (UN)', '联合国'],
+    ['the World Bank', '世界银行'],
+    ['the International Monetary Fund (IMF)', '国际货币基金组织'],
+    ['OECD', '经济合作与发展组织'],
+    ['the European Union (EU)', '欧盟'],
+    ['WTO', '世界贸易组织'],
+    ['WHO', '世界卫生组织'],
+    ['Harvard', '哈佛大学']
+  ]},
+  { cat: '人物（真题高频）', short: '人物', items: [
+    ['Beethoven', '贝多芬'],
+    ['Mozart', '莫扎特'],
+    ['Darwin', '达尔文'],
+    ['Einstein', '爱因斯坦'],
+    ['Shakespeare', '莎士比亚'],
+    ['Newton', '牛顿'],
+    ['Plato', '柏拉图'],
+    ['Aristotle', '亚里士多德']
+  ]},
+  { cat: '专有概念 & 事物（翻译常考）', short: '概念事物', items: [
+    ['the Internet', '互联网'],
+    ['World Wide Web', '万维网'],
+    ['dot-com', '互联网企业'],
+    ['global warming', '全球变暖'],
+    ['greenhouse gas', '温室气体'],
+    ['carbon dioxide', '二氧化碳'],
+    ['brain drain', '人才流失'],
+    ['the Industrial Revolution', '工业革命'],
+    ['the Renaissance', '文艺复兴'],
+    ['Broadway', '百老汇']
+  ]}
+];
+
+const PAPERS = [
+  {
+    year: '2010', score: '10/15', img: 3,
+    paras: [
+      {
+        en: `“Sustainability” has become a popular word these days, but to Ted Ning, the concept will always have personal meaning. Having endured a painful period of unsustainability in his own life made it clear to him that sustainability-oriented values must be expressed through everyday action and choice.`,
+        ref: `“可持续性”如今已经成为一个热门词汇，但对特德·宁而言，这个概念始终有着属于他个人的意义。在亲身经历过一段难以为继的痛苦生活之后，他清楚地认识到：以可持续为导向的价值观，必须通过日常的行动与抉择得以体现。`,
+        draft: `最近，“忍耐力”这个词很火很受欢迎，但对于泰德宁来说，这个词汇的概念他有自己的个人理解。因为，就在他自己的人生中那一段很难忍受的痛苦时期，让他清楚地认知到具有需要忍耐力的情况存在于我们每天的行为和选择中。`
+      },
+      {
+        en: `Ning recalls spending a confusing year in the late 1990s selling insurance. He’d been through the dot-com boom and burst and, desperate for a job, signed on with a Boulder agency.`,
+        ref: '',
+        draft: `回忆着那个他花费了他困惑的一年，在20世纪九零年代末买保险的日子。他已经经历了网络的爆炸兴起与破灭，也经历过找工作的绝望，最终签约了邦德代理机构`
+      },
+      {
+        en: `It didn’t go well. “It was a really bad move because that’s not my passion,” says Ning, whose dilemma about the job translated, predictably, into a lack of sales. “I was miserable. I had so much anxiety that I would wake up in the middle of the night and stare at the ceiling. I had no money and needed the job. Everyone said, ‘Just wait, you’ll turn the corner, give it some time.’”`,
+        ref: '',
+        draft: `他这样的经历称不上多好。宁说，“这确实是个糟糕的安排，因为我志不在此”，可以预测到，他关于工作变化的两难困境导致他的销量不佳。“我很悲伤。我也很焦虑，半夜辗转惊醒，甚至盯着天花板发呆。我没有钱，且还需要工作。所有人都说，“等待即可，不久你就可以峰回路转，给自己一些时间”。`
+      }
+    ],
+    notes: [
+      `<b>sustainability / unsustainability</b>：可持续性 / 难以为继，别译成“忍耐力”。`,
+      `<b>expressed through</b>（原图框出）：“通过……得以体现/表达”，through 要译出来。`,
+      `<b>sustainability-oriented values</b>（原图批注“价值观”）：“以可持续为导向的价值观”。`,
+      `<b>spending a confusing year</b>（原图框出）：是“度过迷茫/困惑的一年”，不是“花费了他困惑的一年”。`,
+      `<b>desperate for a job</b>（原图批注“迫切需求 ≠ 绝望，记错了”）：此处是“急需工作、急切想找份工作”。`,
+      `<b>translated … into</b>（原图圈出）：不是“翻译”，是“转化为、变成”。`,
+      `<b>predictably</b>（原图批注“不出所料”）：“不出所料地”。`,
+      `<b>miserable</b>（原图圈出）：痛苦的、难过的（不是“悲伤”那么简单）。`,
+      `<b>turn the corner</b>：峰回路转、情况好转（原图批注“峰回路转”）。`
+    ]
+  },
+  {
+    year: '2011', score: '9/15', img: 4,
+    paras: [
+      {
+        en: `Who would have thought that, globally, the IT industry produces about the same volume of greenhouse gases as the world’s airlines do – roughly 2 percent of all CO2 emissions?`,
+        ref: `谁能想到，在全球范围内，IT行业产生的温室气体总量和全球航空公司相当——大约占二氧化碳总排放量的2%？`,
+        draft: `谁想过，世界上，IT行业可以产出和世界航线相当容量的温室气体呢——大约百分之二的二氧化碳排放量？`
+      },
+      {
+        en: `Many everyday tasks take a surprising toll on the environment. A Google search can leak between 0.2 and 7.0 grams of CO2, depending on how many attempts are needed to get the “right” answer. To deliver results to its users quickly, then, Google has to maintain vast data centres around the world, packed with powerful computers. While producing large quantities of CO2, these computers emit a great deal of heat, so the centres need to be well air-conditioned, which uses even more energy.`,
+        ref: `许多日常活动都会对环境造成惊人的负面影响。一次谷歌搜索会排放0.2至7.0克二氧化碳，具体数值取决于得到“正确”答案所需要的搜索次数。因此，为快速向用户返回结果，谷歌必须在全球各地维护庞大的数据中心，里面配备着功能强大的计算机。这些计算机在产生大量二氧化碳的同时，还会释放大量热量，因此数据中心需要良好的空调系统，而这又会消耗更多能源。`,
+        draft: `大量的每日任务在环境方面拥有一个惊人的死亡率。一条谷歌搜索信息能够泄漏0.2到7.0克二氧化碳，因为搜索依赖于有多少尝试就要得到多少个正确的答案。然而，为了快速传给用户结果，谷歌得一直维护着全球的大量数据中心，同时还有拥有强大算力的计算机。当产出大量二氧化碳时，这些计算机内部温度会随之迅速升高。因此，这些数据中心需要良好的、有更多能量可供使用的环境条件。`
+      },
+      {
+        en: `However, Google and other big tech providers monitor their efficiency closely and make improvements. Monitoring is the first step on the road to reduction, but there is much more to be done, and not just by big companies.`,
+        ref: `不过，谷歌以及其他大型科技供应商会密切监测自身的能源使用效率，并持续改进。监测只是迈向减排之路的第一步，还有大量工作有待完成，而且这并不只是大公司的责任。`,
+        draft: `然而，谷歌和其他的高科技巨擘不仅管控着他们的生产效率，而且不断发展进步。管控的第一步就是减排，但是要做的还有很多，而且不仅仅针对大型公司。`
+      }
+    ],
+    notes: [
+      `<b>Who would have thought</b>（批注“虚拟语气”）：谁能想到，表惊讶。`,
+      `<b>take a surprising toll on</b>（批注“伤及人数、严重影响！记错”）：对……造成惊人的负面影响，toll 在此不是“死亡率”。`,
+      `<b>depending on</b>（批注“取决于”）：取决于，不是“依赖”。`,
+      `<b>packed with</b>（批注“配备”）：配备有、装满（后置定语修饰 data centres）。`,
+      `<b>monitor … closely</b>：密切监测，closely 不可漏译；efficiency 这里指“能源使用效率”。`,
+      `<b>make improvements</b>（批注“加以改善”）：加以改进，别译成“发展进步”。`,
+      `<b>on the road to</b>（批注“在路上？”）：通往……之路，to 是介词后接名词。`,
+      `<b>air-conditioned</b>：装空调、有空调系统；emit：释放。`
+    ]
+  },
+  {
+    year: '2012', score: '9/15', img: 5,
+    paras: [
+      {
+        en: `When people in developing countries worry about migration, they are usually concerned at the prospect of their best and brightest departure to Silicon Valley or to hospitals and universities in the developed world. These are the kind of workers that countries like Britain, Canada and Australia try to attract by using immigration rules that privilege college graduates.`,
+        ref: `当发展中国家的人们担忧移民问题时，他们通常担心本国最优秀、最聪慧的人才会去往硅谷，或是发达国家的医院、大学工作。英国、加拿大、澳大利亚这类国家，正是试图通过偏向大学毕业生的移民政策，吸引这类人才。`,
+        draft: `当发展中国家的人们担忧移民的问题时，他们通常担心的是，他们国家最好最闪亮的部门，移民去往发达国家的赛里肯山谷、医院或是大学。比如像英国、加拿大和澳大利亚那些国家，想要吸收引入那些人才工作者，他们通常利用大学毕业生特权相关的移民政策`
+      },
+      {
+        en: `Lots of studies have found that well-educated people from developing countries are particularly likely to emigrate. A big survey of Indian households in 2004 found that nearly 40% of emigrants had more than a high-school education, compared with around 3.3% of all Indians over the age 25. This “brain drain” has long bothered policymakers in poor countries. They fear that it hurts their economies, depriving them of much-needed skilled workers who could have taught at their universities, worked in their hospitals and come up with clever new products for their factories to make.`,
+        ref: `大量研究表明，发展中国家受过良好教育的人更容易移民。2004年针对印度家庭的大型调查发现，近40%的移民拥有高中以上学历；相比之下，印度25岁以上人群中，该比例仅约3.3%。这种“人才流失”长期困扰着贫困国家的政策制定者。他们担心，这会损害本国经济，使国家失去亟需的技术人才；这些人本可以在国内大学任教、在医院工作，或是研发新颖的产品供本国工厂生产。`,
+        draft: `大量调查发现，发展中国家中受到良好教育的人才很大可能会移民。2004年对印度房屋持有者的大型调查发现，几乎40%的移民者都有过高中以上的教育经历，相比之下，占全印度年龄超过25岁所有人大中的3.3%。这种“大脑消失（核心人才流失）”已经长时间困扰落后国家的政策制定者。政策制定者他们担心，这种流失状况会伤害他们国家的经济，剥夺了本应在其大学任教的、急需的人才，那些在医院的工作者和那些能为其工厂想出创新产品的人。`
+      }
+    ],
+    notes: [
+      `<b>Silicon Valley</b>（批注“是硅谷！硅谷是美国的，后面发达国家是医院/大学的定语”）：硅谷；or to hospitals and universities <b>in the developed world</b> 是同属“发达国家”的并列成分，别串位。`,
+      `<b>best and brightest</b>：最优秀、最聪慧的人（不是“最好最闪亮的部门”）。`,
+      `<b>be particularly likely to</b>：尤其有可能、更容易。`,
+      `<b>households</b>（批注“家庭”）：家庭，不是“房屋持有者”。`,
+      `<b>brain drain</b>：人才流失，不是“大脑消失”。`,
+      `<b>depriving … of</b>（批注“剥夺的”）：剥夺、使丧失。`,
+      `<b>much-needed</b>：亟需的、急需的。`,
+      `<b>come up with</b>：想出、研发出。`,
+      `<b>privilege college graduates</b>：偏向/优待大学毕业生。`
+    ]
+  },
+  {
+    year: '2013', score: '10/15', img: 6,
+    paras: [
+      {
+        en: `I can pick a date from the past 53 years and know instantly where I was, what happened in the news and even the day of the week. I’ve been able to do this since I was four.`,
+        ref: `我可以在过去53年里任选一个日期，立刻想起当时自己身在何处、新闻里发生了什么，甚至那天是星期几。我从四岁起就具备这个能力。`,
+        draft: `我可以从过去53年内选一个日期，知道我在哪，新闻里发生了什么，甚至那天是星期几。这是我四岁起能做到的事。`
+      },
+      {
+        en: `I never feel overwhelmed with the amount of information my brain absorbs. My mind seems to be able to cope and the information is stored away neatly. When I think of a sad memory, I do what everybody does – try to put it to one side. I don’t think it’s harder for me just because my memory is clearer. Powerful memory doesn’t make my emotions any more acute or vivid. I can recall the day my grandfather died and the sadness I felt when we went to the hospital the day before. I also remember that the musical play Hair opened on Broadway on the same day – they both just pop into my mind in the same way.`,
+        ref: `我从来不会因为大脑接收的海量信息而不堪重负。我的大脑似乎能够从容应对，并且把这些信息条理清晰地储存起来。当我回想起一段悲伤的记忆时，我和所有人一样——试着把它搁置一边。我并不觉得这件事对我来说更难，仅仅是因为我的记忆更加清晰。超强的记忆力并不会让我的情绪变得更加强烈或是真切。我能够回忆起祖父离世那天，还有前一天我们去医院时我感受到的悲伤。我也记得，音乐剧《毛发》恰好在同一天在百老汇首演——两件事就这样以同样的方式浮现在我的脑海里。`,
+        draft: `我从没觉得我的大脑吸收大量的信息会压垮我。我的思维好像能够处理并并有条地存储好这些信息。每当我回忆一段伤心的记忆，我会和其他人一样，尝试把它放下放一边去。我不认为这对我很难，只是因为我的记性非常好。这种充满能量的记忆不会让我的情绪更加敏感和生动。我能想起，我外祖父去世的那天，甚至前一天当我们走进医院，我那时的悲伤。我同样能记得那个同一天，在百老汇演出的音乐剧《头发》——它俩以同样的方式一下子蹦到我的脑子里。`
+      }
+    ],
+    notes: [
+      `<b>overwhelmed with</b>：被……压得不堪重负，表因大量事物而难以承受。`,
+      `<b>seems to</b>（批注“似乎”）：似乎，好像；cope：应对、处理。`,
+      `<b>stored away neatly</b>（neatly 不可漏）：有条理地储存起来。`,
+      `<b>Powerful memory</b>：超强的记忆力（不是“充满能量的记忆”）。`,
+      `<b>vivid</b>（批注“？”）：真切的、鲜活的，形容记忆感受，不只是“生动”。`,
+      `<b>acute</b>：强烈的、敏锐的。`,
+      `<b>on Broadway</b>（批注“谁会知道是百老汇”）：在百老汇（专有地点固定译法），不是“在宽路”。`,
+      `<b>pop into one’s mind</b>：突然浮现在某人脑海中。`,
+      `<b>Hair</b>：音乐剧《毛发》（译名）。`
+    ]
+  },
+  {
+    year: '2014', score: '10/15', img: 7,
+    paras: [
+      {
+        en: `Most people would define optimism as being endlessly happy, with a glass that’s perpetually half full. But that’s exactly the kind of false cheerfulness that positive psychologists wouldn’t recommend. “Healthy optimism means being in touch with reality,” says Tal Ben-Shahar, a Harvard professor. According to Ben-Shahar, realistic optimists are those who make the best of things that happen, but not those who believe everything happens for the best.`,
+        ref: `大多数人会把乐观定义为永远快乐，秉持“杯子永远半满”的心态。但积极心理学家并不推崇这种虚假的乐观。哈佛大学教授塔尔·本-沙哈尔说：“健康的乐观意味着立足现实。”在本-沙哈尔看来，现实型乐观主义者会尽力从已经发生的事情中发掘积极一面，而不是相信所有事情都会朝着最好的方向发展。`,
+        draft: `很多人可能会把乐观主义定义为无尽的开心，甚至是那永远有一半水的玻璃杯。但那却是积极心理学家不建议的虚假的快乐。“健康的乐观主义意味着和现实接触”，哈佛大学教授泰本沙哈教授所说。根据泰本沙哈教授所说，现实主义的乐观者们会尽力找到已发生事物的好的一面，而不是认为所有都是好事（全只有好的那面）。`
+      },
+      {
+        en: `Ben-Shahar uses three optimistic exercises. When he feels down – say, after giving a bad lecture – he grants himself permission to be human. He reminds himself that not every lecture can be a Nobel winner; some will be less effective than others. Next is reconstruction. He analyzes the weak lecture, learning lessons for the future about what works and what doesn’t. Finally, there is perspective, which involves acknowledging that in the grand scheme of life, one lecture really doesn’t matter.`,
+        ref: `本-沙哈尔介绍了三种乐观训练方法。当他情绪低落时——比如一场演讲效果很差之后，他会允许自己接纳自身的不完美。他提醒自己，不是每一场演讲都能精彩绝伦，总有一些效果不尽如人意。第二种方法是认知重构。他会分析这场失败的演讲，从中吸取教训，明白哪些做法可行、哪些不可行。最后是建立大局观：要认识到，放在漫长的人生里，一场演讲其实无足轻重。`,
+        draft: `泰本沙哈教授进行了三个乐观方面的练习尝试。让他感受到低迷时——说，在搞砸个演讲后——他承认自己是一个普通人。他提醒自己不是每次演讲都能得到诺贝尔赢家的称号；有些讲座的效果没有别人好。接下来是复盘。他分析了有缺欠的演讲，从中吸取一些教训，总结以后的讲座什么需要做，什么不需要。最后，这里有一种视角，在人生的蓝图中，一场讲座实际上无关紧要。`
+      }
+    ],
+    notes: [
+      `<b>define … as</b>：把……定义为；endlessly：无休止地、永远。`,
+      `<b>false cheerfulness</b>（批注“错误的 虚假的”）：虚假的乐观／愉悦；cheerfulness：愉悦、开朗。`,
+      `<b>half full</b>：“杯子半满”的心态；perpetually：永远、始终。`,
+      `<b>a Harvard professor</b>：哈佛大学教授（专有机构固定译法）。`,
+      `<b>being in touch with reality</b>：认清现实、立足现实。`,
+      `<b>make the best of</b>：充分利用，尽力从……中获益。`,
+      `<b>three optimistic exercises</b>：三种乐观训练方法（exercise 此处为练习、训练）。`,
+      `<b>grant oneself permission to be human</b>：接纳自身的不完美（习语）。`,
+      `<b>reconstruction</b>（批注“？”）：认知重构（复盘）。`,
+      `<b>acknowledging</b>：承认、认清（动名词）。`,
+      `<b>perspective</b>（批注“大局观？？”）：大局观、长远视角。`,
+      `<b>in the grand scheme of life</b>：从人生全局来看（固定习语）；grand：宏大的、全局的。`
+    ]
+  }
+];
+
+const GALLERY = [
+  { src: 'assets/1.jpg', title: '图 1 · 必会真题词组', cap: '2010–2013 真题词组与翻译提示' },
+  { src: 'assets/2.jpg', title: '图 2 · 专有名词必会', cap: '地点 · 机构组织 · 人物 · 概念事物' },
+  { src: 'assets/3.jpg', title: '图 3 · 2010 年真题', cap: '2010 年英语二翻译真题（原图得分 10/15）' },
+  { src: 'assets/4.jpg', title: '图 4 · 2011 年真题', cap: '2011 年英语二翻译真题（原图得分 9/15）' },
+  { src: 'assets/5.jpg', title: '图 5 · 2012 年真题', cap: '2012 年英语二翻译真题（原图得分 9/15）' },
+  { src: 'assets/6.jpg', title: '图 6 · 2013 年真题', cap: '2013 年英语二翻译真题（原图得分 10/15）' },
+  { src: 'assets/7.jpg', title: '图 7 · 2014 年真题', cap: '2014 年英语二翻译真题（原图得分 10/15）' }
+];
+
+/* ---------------- 进度存储（localStorage） ---------------- */
+const STORE_KEY = 'guyuan520-study-progress-v1';
+let mem = {};
+try { mem = JSON.parse(localStorage.getItem(STORE_KEY) || '{}') || {}; } catch (e) { mem = {}; }
+function saveMem() { try { localStorage.setItem(STORE_KEY, JSON.stringify(mem)); } catch (e) {} }
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function totalCards() {
+  let n = 0;
+  PHRASES.forEach(g => { n += g.items.length; });
+  PROPER.forEach(c => { n += c.items.length; });
+  return n;
+}
+
+function updateProgress() {
+  const total = totalCards();
+  let done = 0;
+  Object.keys(mem).forEach(k => { if (mem[k]) done++; });
+  document.getElementById('progText').textContent = done + ' / ' + total;
+  document.getElementById('progBar').style.width = (total ? Math.min(100, done / total * 100) : 0) + '%';
+}
+
+/* ---------------- 卡片渲染 ---------------- */
+let phraseFilter = '全部';
+let properFilter = '全部';
+
+function renderPhraseChips() {
+  const chips = document.getElementById('phraseChips');
+  const opts = ['全部'].concat(PHRASES.map(g => g.year));
+  chips.innerHTML = opts.map(o =>
+    `<button class="chip${o === phraseFilter ? ' active' : ''}" data-pfilter="${o}" type="button">${o === '全部' ? '全部年份' : o + ' 年'}</button>`
+  ).join('');
+}
+
+function renderPhrases() {
+  const wrap = document.getElementById('phraseList');
+  wrap.innerHTML = '';
+  PHRASES.forEach(g => {
+    if (phraseFilter !== '全部' && phraseFilter !== g.year) return;
+    const title = document.createElement('div');
+    title.className = 'sec-title';
+    title.innerHTML = `<span>📝 ${g.year} 年真题词组</span><span class="count">${g.items.length} 个</span>`;
+    wrap.appendChild(title);
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    g.items.forEach((it, idx) => {
+      const id = 'p-' + g.year + '-' + idx;
+      const on = !!mem[id];
+      const card = document.createElement('article');
+      card.className = 'pcard' + (on ? ' mem' : '');
+      card.dataset.id = id;
+      card.tabIndex = 0;
+      card.setAttribute('role', 'button');
+      card.setAttribute('aria-label', it.en + '，点击查看释义');
+      card.innerHTML =
+        `<div class="pcard-top">
+           <span class="pill">${g.year}</span>
+           <button class="mem-btn${on ? ' on' : ''}" data-mem="${id}" type="button" aria-pressed="${on}">${on ? '✓ 已背' : '○ 已背'}</button>
+         </div>
+         <div class="pcard-en">${esc(it.en)}</div>
+         <div class="pcard-ans"><span class="zh">${esc(it.zh)}</span>${it.note ? `<br><span class="note">${esc(it.note)}</span>` : ''}</div>
+         <div class="hint">点一下看释义 👀</div>`;
+      grid.appendChild(card);
+    });
+    wrap.appendChild(grid);
+  });
+}
+
+function renderProperChips() {
+  const chips = document.getElementById('properChips');
+  const opts = [{ k: '全部', label: '全部' }].concat(PROPER.map(c => ({ k: c.cat, label: c.short })));
+  chips.innerHTML = opts.map(o =>
+    `<button class="chip${o.k === properFilter ? ' active' : ''}" data-nfilter="${esc(o.k)}" type="button">${esc(o.label)}</button>`
+  ).join('');
+}
+
+function renderProper() {
+  const wrap = document.getElementById('properList');
+  wrap.innerHTML = '';
+  PROPER.forEach((c, ci) => {
+    if (properFilter !== '全部' && properFilter !== c.cat) return;
+    const title = document.createElement('div');
+    title.className = 'sec-title';
+    title.innerHTML = `<span>🏷️ ${esc(c.cat)}</span><span class="count">${c.items.length} 个</span>`;
+    wrap.appendChild(title);
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    c.items.forEach((it, idx) => {
+      const id = 'n-' + ci + '-' + idx;
+      const on = !!mem[id];
+      const card = document.createElement('article');
+      card.className = 'pcard' + (on ? ' mem' : '');
+      card.dataset.id = id;
+      card.tabIndex = 0;
+      card.setAttribute('role', 'button');
+      card.setAttribute('aria-label', it[0] + '，点击查看中文');
+      card.innerHTML =
+        `<div class="pcard-top">
+           <span class="pill">${esc(c.short)}</span>
+           <button class="mem-btn${on ? ' on' : ''}" data-mem="${id}" type="button" aria-pressed="${on}">${on ? '✓ 已背' : '○ 已背'}</button>
+         </div>
+         <div class="pcard-en">${esc(it[0])}</div>
+         <div class="pcard-ans"><span class="zh">${esc(it[1])}</span></div>
+         <div class="hint">点一下看中文 👀</div>`;
+      grid.appendChild(card);
+    });
+    wrap.appendChild(grid);
+  });
+}
+
+function renderPapers() {
+  const wrap = document.getElementById('paperList');
+  wrap.innerHTML = PAPERS.map((p, pi) =>
+    `<article class="paper" data-paper="${pi}">
+       <button class="paper-head" data-ptoggle="${pi}" type="button" aria-expanded="true">
+         <h2>${p.year} 年英语二翻译真题</h2>
+         <span class="score">原图 ${p.score}</span>
+         <span class="chev">▾</span>
+       </button>
+       <div class="paper-body">
+         ${p.paras.map((para, qi) => {
+           const refId = 'ref-' + p.year + '-' + qi;
+           const draftId = 'draft-' + p.year + '-' + qi;
+           return `<div class="para">
+             <p class="en">${esc(para.en)}</p>
+             <div class="btn-row" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px">
+               ${para.ref ? `<button class="mini-btn" data-reveal="${refId}" type="button" aria-pressed="false">👀 参考译文</button>` : ''}
+               ${para.draft ? `<button class="mini-btn" data-reveal="${draftId}" type="button" aria-pressed="false">✏️ 原图批改版译文</button>` : ''}
+             </div>
+             ${para.ref ? `<div class="trans ref hidden" id="${refId}"><span class="lbl">参考译文</span>${esc(para.ref)}</div>` : ''}
+             ${para.draft ? `<div class="trans draft hidden" id="${draftId}"><span class="lbl">原图批改版译文（对照看看哪里被改）</span>${esc(para.draft)}</div>` : ''}
+             ${!para.ref ? `<p class="notice">※ 原图此段未附参考译文，只保留了批改版译文。</p>` : ''}
+           </div>`;
+         }).join('')}
+         <div class="notes">
+           <h3>⭐ 这一年的批注 &amp; 扣分点</h3>
+           <ul>${p.notes.map(n => `<li>${n}</li>`).join('')}</ul>
+         </div>
+         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+           <button class="mini-btn" data-img="${p.img}" type="button">🖼️ 查看原图（第 ${p.img} 张）</button>
+         </div>
+       </div>
+     </article>`
+  ).join('');
+}
+
+function renderGallery() {
+  const g = document.getElementById('gallery');
+  g.innerHTML = GALLERY.map((it, i) =>
+    `<button type="button" data-img="${i + 1}">
+       <img src="${it.src}" alt="${esc(it.title)}" loading="lazy">
+       <span class="cap"><b>${esc(it.title)}</b>${esc(it.cap)}</span>
+     </button>`
+  ).join('');
+}
+
+/* ---------------- 交互 ---------------- */
+function toggleMem(id, btn) {
+  mem[id] = !mem[id];
+  if (!mem[id]) delete mem[id];
+  saveMem();
+  const on = !!mem[id];
+  if (btn) {
+    btn.classList.toggle('on', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '✓ 已背' : '○ 已背';
+    const card = btn.closest('.pcard');
+    if (card) card.classList.toggle('mem', on);
+  }
+  updateProgress();
+}
+
+document.addEventListener('click', function (ev) {
+  const memBtn = ev.target.closest('.mem-btn');
+  if (memBtn) {
+    ev.stopPropagation();
+    toggleMem(memBtn.dataset.mem, memBtn);
+    return;
+  }
+  const card = ev.target.closest('.pcard');
+  if (card) {
+    card.classList.toggle('revealed');
+    return;
+  }
+  const pchip = ev.target.closest('[data-pfilter]');
+  if (pchip) {
+    phraseFilter = pchip.dataset.pfilter;
+    renderPhraseChips();
+    renderPhrases();
+    return;
+  }
+  const nchip = ev.target.closest('[data-nfilter]');
+  if (nchip) {
+    properFilter = nchip.dataset.nfilter;
+    renderProperChips();
+    renderProper();
+    return;
+  }
+  const phead = ev.target.closest('[data-ptoggle]');
+  if (phead) {
+    const paper = phead.closest('.paper');
+    const collapsed = paper.classList.toggle('collapsed');
+    phead.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    return;
+  }
+  const revealBtn = ev.target.closest('[data-reveal]');
+  if (revealBtn) {
+    const box = document.getElementById(revealBtn.dataset.reveal);
+    if (box) {
+      const hidden = box.classList.toggle('hidden');
+      revealBtn.classList.toggle('on', !hidden);
+      revealBtn.setAttribute('aria-pressed', hidden ? 'false' : 'true');
+    }
+    return;
+  }
+  const imgBtn = ev.target.closest('[data-img]');
+  if (imgBtn) {
+    openLightbox(parseInt(imgBtn.dataset.img, 10) - 1);
+    return;
+  }
+  const tabBtn = ev.target.closest('.tab');
+  if (tabBtn) {
+    switchTab(tabBtn.dataset.tab);
+    return;
+  }
+});
+
+document.addEventListener('keydown', function (ev) {
+  if (ev.key === 'Escape') { closeLightbox(); return; }
+  if ((ev.key === 'Enter' || ev.key === ' ') && document.activeElement && document.activeElement.classList.contains('pcard')) {
+    ev.preventDefault();
+    document.activeElement.classList.toggle('revealed');
+  }
+  if (document.getElementById('lightbox').classList.contains('open')) {
+    if (ev.key === 'ArrowLeft') stepLightbox(-1);
+    if (ev.key === 'ArrowRight') stepLightbox(1);
+  }
+});
+
+function switchTab(name) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === name));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
+  const tabsEl = document.getElementById('tabs');
+  if (window.scrollY > tabsEl.offsetTop) window.scrollTo({ top: tabsEl.offsetTop });
+}
+
+document.getElementById('showAllRef').addEventListener('click', function () {
+  document.querySelectorAll('#paperList .trans.ref').forEach(box => {
+    box.classList.remove('hidden');
+    const btn = document.querySelector('[data-reveal="' + box.id + '"]');
+    if (btn) { btn.classList.add('on'); btn.setAttribute('aria-pressed', 'true'); }
+  });
+});
+document.getElementById('hideAllRef').addEventListener('click', function () {
+  document.querySelectorAll('#paperList .trans').forEach(box => box.classList.add('hidden'));
+  document.querySelectorAll('#paperList [data-reveal]').forEach(btn => { btn.classList.remove('on'); btn.setAttribute('aria-pressed', 'false'); });
+});
+document.getElementById('resetBtn').addEventListener('click', function () {
+  if (!Object.keys(mem).length) return;
+  if (confirm('确定要清空全部「已背」进度吗？')) {
+    mem = {};
+    saveMem();
+    renderPhrases();
+    renderProper();
+    updateProgress();
+  }
+});
+
+/* ---------------- 原图灯箱 ---------------- */
+let lbIndex = 0;
+function openLightbox(i) {
+  lbIndex = (i + GALLERY.length) % GALLERY.length;
+  const lb = document.getElementById('lightbox');
+  document.getElementById('lbImg').src = GALLERY[lbIndex].src;
+  document.getElementById('lbImg').alt = GALLERY[lbIndex].title;
+  document.getElementById('lbCap').textContent = GALLERY[lbIndex].title + ' — ' + GALLERY[lbIndex].cap;
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function stepLightbox(d) { openLightbox(lbIndex + d); }
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lbPrev').addEventListener('click', function () { stepLightbox(-1); });
+document.getElementById('lbNext').addEventListener('click', function () { stepLightbox(1); });
+document.getElementById('lightbox').addEventListener('click', function (ev) {
+  if (ev.target === this) closeLightbox();
+});
+
+/* ---------------- 初始化 ---------------- */
+renderPhraseChips();
+renderPhrases();
+renderProperChips();
+renderProper();
+renderPapers();
+renderGallery();
+updateProgress();
+</script>
+</body>
+</html>
